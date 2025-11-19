@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    align-items: center;
+    margin: 8px;
+   
+}
+
+.botao {
+    width: 200px;
+    height: 30px;
+   border-radius: 10px;
+    background-color: black;
+}
+
+input {
+   border-color: aliceblue;
+   
+  
+}
+
+.calcu {
+  
+    background-color: rgb(186, 125, 243);
+    height: 520px;
+    width: 320px;
+    margin: 0 auto;
+    border-radius: 10px;
+
+}
+
+h1 {
+    border-bottom: 5px solid black;
+    margin-bottom: 10px;
+}
+
+.borda {
+    border: 300px;
+    background-color: black;
+   width: 200px;
+    height: 100px;
+    padding:17;
+    margin: 0 auto;
+    border-radius: 10px;
+    padding: 33px;
+    color: white;
+}
+
+.a {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+   
+    
+}
+
+.b {
+   width: 40%;
+}
+
+
